@@ -9,3 +9,5 @@
 # https://integration2.sapjam.com/wiki/show/XP6XLhWRyPBg3sntIW0nqT
 
 # https://integration2.sapjam.com/ideas/twhaa1UYKaiSkXpAnoKW6o
+
+http://dewdfms0036.wdf.sap.corp:8080/job/com.sap.jam.mobileapplication-master-GIT-DEV-CI-ENTERPRISE/273/
