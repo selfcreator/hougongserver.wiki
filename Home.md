@@ -1,4 +1,4 @@
-sapjam://launch?server=jam19.sapjam.com&company=agrosupers.cubetree.biz
+[sapjam://launch?server=jam19.sapjam.com&company=agrosupers.cubetree.biz](sapjam://launch?server=jam19.sapjam.com&company=agrosupers.cubetree.biz)
 
 https://integration2.sapjam.com/discussions/wEErILRmGULEKA6NqmVh7w
 
