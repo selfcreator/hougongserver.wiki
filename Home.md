@@ -1,3 +1,5 @@
+sapjam://launch?server=jam19.sapjam.com&company=agrosupers.cubetree.biz
+
 https://integration2.sapjam.com/discussions/wEErILRmGULEKA6NqmVh7w
 
 # https://integration2.sapjam.com/profile/wall/tIZdUKm922VYFN0oFFcSBd
